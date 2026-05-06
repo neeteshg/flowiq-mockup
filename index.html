@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowIQ | Digital Workforce Accelerator</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav-logo" onclick="app.showPage('home')">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        FlowIQ
+      </div>
+      <div class="nav-links">
+        <a href="#" onclick="app.showPage('home')" class="active" data-nav="home">Home</a>
+        <a href="#" onclick="app.showPage('dashboard')" data-nav="dashboard">Platform</a>
+        <a href="#" class="btn btn-primary" onclick="app.showPage('dashboard')">Launch Demo</a>
+      </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="page-home" class="page active">
+      <section class="hero">
+        <div class="hero-badge">
+          <i class="fa-solid fa-sparkles"></i> The New Era of AI-Native Enablement
+      </div>
+        <h1>Learn. Build. Deploy.<br><span>In the Flow of Work.</span></h1>
+        <p>FlowIQ merges contextual micro-learning with an organizational knowledge graph, empowering employees to instantly build and deploy AI agents that automate operations.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="app.showPage('dashboard')">
+            Explore Platform <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="btn btn-ghost" onclick="app.showPage('market')">
+          View Agent Marketplace
+        </button>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <div class="number">84%</div>
+        <div class="label">Faster Time-to-Competency</div>
+          <div class="source">vs. traditional LMS</div>
+        </div>
+        <div class="stat-card">
+          <div class="number">$6T</div>
+          <div class="label">Digital Labor TAM</div>
+          <div class="source">Total Addressable Market</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">3.5x</div>
+        <div class="label">Higher Agent Deployment</div>
+        <div class="source">When learned in context</div>
+        </div>
+      </section>
+
+      <div class="section-header">
+        <h2>The FlowIQ Flywheel</h2>
+      <p>How our multi-sided platform generates compounding network effects.</p>
+      </div>
+
+      <section class="features">
+        <div class="feature-card">
+          <div class="feature-icon fi-learn"><i class="fa-solid fa-book-open"></i></div>
+          <h3>1. Detect & Learn</h3>
+          <p>AI detects skill gaps directly in Slack/Teams and delivers 3-minute contextual micro-lessons exactly when needed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon fi-build"><i class="fa-solid fa-hammer"></i></div>
+          <h3>2. Build Agents</h3>
+          <p>Apply the lesson immediately by using our no-code builder to create an AI agent that automates the workflow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon fi-know"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>3. Enclose Knowledge</h3>
+          <p>Every problem solved enriches the enterprise Knowledge Graph, making future learning more relevant for everyone.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon fi-market"><i class="fa-solid fa-store"></i></div>
+          <h3>4. Ecosystem Market</h3>
+          <p>Partners and internal teams publish templates to the marketplace, creating cross-side network effects.</p>
+      </div>
+    </section>
+    </div>
+
+    <!-- DASHBOARD/PLATFORM SHELL -->
+    <div id="page-dashboard" class="page">
+      <div class="dash-layout">
+        <!-- Sidebar -->
+        <aside class="dash-sidebar">
+          <div class="user-info">
+            <div class="avatar">NG</div>
+            <div>
+              <div class="user-name">Neetesh Gupta</div>
+              <div class="user-role">Operations Manager</div>
+            </div>
+          </div>
+          <nav class="side-nav">
+            <a href="#" class="active" onclick="app.showDashView('overview', this)"><i class="fa-solid fa-chart-pie"></i> Overview</a>
+            <a href="#" onclick="app.showDashView('flow', this)"><i class="fa-solid fa-bolt"></i> Learning Flow</a>
+            <a href="#" onclick="app.showDashView('builder', this)"><i class="fa-solid fa-robot"></i> Agent Builder</a>
+            <a href="#" onclick="app.showDashView('market', this)"><i class="fa-solid fa-store"></i> Marketplace</a>
+            <a href="#" onclick="app.showDashView('analytics', this)"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+          </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="dash-main" id="dash-content">
+          <!-- Content injected by JS -->
+        </main>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+  
